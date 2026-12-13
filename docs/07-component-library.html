@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 · Component library · Nexora Baseline</title>
+<meta name="description" content="07 · Component library">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var t=localStorage.getItem('nb-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+</head>
+<body>
+<style>.prose{max-width:760px}.prose h1{font-size:clamp(2.25rem,1.5rem + 3vw,3.25rem);line-height:1.08;font-weight:700;letter-spacing:-.015em;margin-bottom:24px}.prose h2{font-size:26px;font-weight:600;margin:48px 0 12px}.prose h3{font-size:21px;font-weight:600;margin:32px 0 8px}.prose p,.prose li{color:var(--ink-muted)}.prose p{margin:12px 0}.prose strong{color:var(--ink)}.prose a{color:var(--link)}.prose code{font-family:var(--font-mono);font-size:.88em;background:var(--bg-alt);padding:1px 5px;border-radius:4px;color:var(--ink)}.prose pre{background:var(--bg-alt);padding:16px;border-radius:12px;overflow:auto}.prose pre code{background:none;padding:0}.prose table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0;display:block;overflow-x:auto}.prose th,.prose td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top}.prose th{color:var(--ink);font-weight:600}.prose td{color:var(--ink-muted)}</style><a class="skip" href="#main">Skip to content</a>
+<header class="shell-bar"><div class="shell-bar__in">
+<a class="shell-bar__brand" href="../index.html">Nexora Baseline</a>
+<nav aria-label="Site"><a href="../index.html">Overview</a><a href="../example/index.html">Example homepage</a><a href="../example/product.html">Product page</a><a href="../components/index.html">Components</a><a href="../tokens/index.html">Tokens &amp; styles</a><a href="../docs/index.html" aria-current="page">Docs</a><a href="https://github.com/joshstevensonx/joshstevensonx.github.io">GitHub</a></nav>
+<label><span>Theme </span><select data-theme-select aria-label="Theme"><option value="light">Neutral light</option><option value="dark">Neutral dark</option><option value="ember">Bright accent</option><option value="noir">Premium dark</option><option value="mono">Mono</option></select></label>
+</div></header>
+<div class="doc"><aside class="doc__side" aria-label="Docs"><h2>Guidelines</h2><ul><li><a href="../docs/index.html">Overview (README)</a></li><li><a href="../docs/01-executive-summary.html">01 · Executive summary</a></li><li><a href="../docs/02-apple-patterns.html">02 · Apple pattern breakdown</a></li><li><a href="../docs/03-best-of-matrix.html">03 · Best-of matrix</a></li><li><a href="../docs/04-tokens.html">04 · Design tokens</a></li><li><a href="../docs/05-site-archetypes.html">05 · Site archetypes and IA</a></li><li><a href="../docs/06-page-templates.html">06 · Page templates</a></li><li><a href="../docs/07-component-library.html">07 · Component library</a></li><li><a href="../docs/08-motion.html">08 · Motion and scroll storytelling</a></li><li><a href="../docs/09-content-design.html">09 · Content design</a></li><li><a href="../docs/10-forms-conversion.html">10 · Forms and conversion</a></li><li><a href="../docs/11-support-chat.html">11 · Support and chat</a></li><li><a href="../docs/12-imagery-media.html">12 · Imagery and media</a></li><li><a href="../docs/13-tech-stack.html">13 · Reference tech stack</a></li><li><a href="../docs/14-quality-gates.html">14 · Quality gates</a></li><li><a href="../docs/15-governance.html">15 · Design-system governance</a></li><li><a href="../docs/16-adoption-playbook.html">16 · Adoption playbook</a></li><li><a href="../docs/17-open-questions.html">17 · Open questions</a></li><li><a href="../docs/contrast-report.html">Contrast report</a></li></ul><h2>Components</h2><ul><li><a href="../docs/components/Button.html">Button</a></li><li><a href="../docs/components/TextLink.html">TextLink</a></li><li><a href="../docs/components/FormField.html">FormField</a></li><li><a href="../docs/components/GlobalNav.html">GlobalNav</a></li><li><a href="../docs/components/LocalNav.html">LocalNav</a></li><li><a href="../docs/components/Footer.html">Footer</a></li><li><a href="../docs/components/HeroTile.html">HeroTile</a></li><li><a href="../docs/components/PromoTile.html">PromoTile</a></li><li><a href="../docs/components/HighlightsCarousel.html">HighlightsCarousel</a></li><li><a href="../docs/components/CtaBand.html">CtaBand</a></li><li><a href="../docs/components/FeatureCard.html">FeatureCard</a></li><li><a href="../docs/components/ListingCard.html">ListingCard</a></li><li><a href="../docs/components/StatGrid.html">StatGrid</a></li><li><a href="../docs/components/KpiTile.html">KpiTile</a></li><li><a href="../docs/components/CompareTable.html">CompareTable</a></li><li><a href="../docs/components/PricingTable.html">PricingTable</a></li><li><a href="../docs/components/QuoteEstimator.html">QuoteEstimator</a></li><li><a href="../docs/components/FaqAccordion.html">FaqAccordion</a></li><li><a href="../docs/components/Testimonial.html">Testimonial</a></li><li><a href="../docs/components/ChatWidget.html">ChatWidget</a></li><li><a href="../docs/components/Banner.html">Banner</a></li><li><a href="../docs/components/CookieConsent.html">CookieConsent</a></li></ul></aside><details class="doc__mnav"><summary>All guidelines</summary><div class="doc__side doc__side--m"><h2>Guidelines</h2><ul><li><a href="../docs/index.html">Overview (README)</a></li><li><a href="../docs/01-executive-summary.html">01 · Executive summary</a></li><li><a href="../docs/02-apple-patterns.html">02 · Apple pattern breakdown</a></li><li><a href="../docs/03-best-of-matrix.html">03 · Best-of matrix</a></li><li><a href="../docs/04-tokens.html">04 · Design tokens</a></li><li><a href="../docs/05-site-archetypes.html">05 · Site archetypes and IA</a></li><li><a href="../docs/06-page-templates.html">06 · Page templates</a></li><li><a href="../docs/07-component-library.html">07 · Component library</a></li><li><a href="../docs/08-motion.html">08 · Motion and scroll storytelling</a></li><li><a href="../docs/09-content-design.html">09 · Content design</a></li><li><a href="../docs/10-forms-conversion.html">10 · Forms and conversion</a></li><li><a href="../docs/11-support-chat.html">11 · Support and chat</a></li><li><a href="../docs/12-imagery-media.html">12 · Imagery and media</a></li><li><a href="../docs/13-tech-stack.html">13 · Reference tech stack</a></li><li><a href="../docs/14-quality-gates.html">14 · Quality gates</a></li><li><a href="../docs/15-governance.html">15 · Design-system governance</a></li><li><a href="../docs/16-adoption-playbook.html">16 · Adoption playbook</a></li><li><a href="../docs/17-open-questions.html">17 · Open questions</a></li><li><a href="../docs/contrast-report.html">Contrast report</a></li></ul><h2>Components</h2><ul><li><a href="../docs/components/Button.html">Button</a></li><li><a href="../docs/components/TextLink.html">TextLink</a></li><li><a href="../docs/components/FormField.html">FormField</a></li><li><a href="../docs/components/GlobalNav.html">GlobalNav</a></li><li><a href="../docs/components/LocalNav.html">LocalNav</a></li><li><a href="../docs/components/Footer.html">Footer</a></li><li><a href="../docs/components/HeroTile.html">HeroTile</a></li><li><a href="../docs/components/PromoTile.html">PromoTile</a></li><li><a href="../docs/components/HighlightsCarousel.html">HighlightsCarousel</a></li><li><a href="../docs/components/CtaBand.html">CtaBand</a></li><li><a href="../docs/components/FeatureCard.html">FeatureCard</a></li><li><a href="../docs/components/ListingCard.html">ListingCard</a></li><li><a href="../docs/components/StatGrid.html">StatGrid</a></li><li><a href="../docs/components/KpiTile.html">KpiTile</a></li><li><a href="../docs/components/CompareTable.html">CompareTable</a></li><li><a href="../docs/components/PricingTable.html">PricingTable</a></li><li><a href="../docs/components/QuoteEstimator.html">QuoteEstimator</a></li><li><a href="../docs/components/FaqAccordion.html">FaqAccordion</a></li><li><a href="../docs/components/Testimonial.html">Testimonial</a></li><li><a href="../docs/components/ChatWidget.html">ChatWidget</a></li><li><a href="../docs/components/Banner.html">Banner</a></li><li><a href="../docs/components/CookieConsent.html">CookieConsent</a></li></ul></div></details><main id="main" class="doc__main prose"><h1 id="07-component-library">07 · Component library</h1>
+<p>Organised by Atomic Design. Each component has a live preview and a README (anatomy, variants, states, ARIA, keyboard, primitive, do/don't). In React, build on <strong>Radix UI primitives</strong> (or their <strong>shadcn/ui</strong> wrappers) and style them with the tokens. Without React, the HTML in each preview is the reference.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Component</th>
+<th>Radix / shadcn primitive</th>
+<th>ARIA pattern (APG)</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Atom</td>
+<td><code>Button</code></td>
+<td><code>Slot</code> (asChild)</td>
+<td>button</td>
+<td>Everywhere</td>
+</tr>
+<tr>
+<td>Atom</td>
+<td><code>TextLink</code></td>
+<td>(native <code>&lt;a&gt;</code>)</td>
+<td>link</td>
+<td>Tiles, cards</td>
+</tr>
+<tr>
+<td>Molecule</td>
+<td><code>FormField</code></td>
+<td><code>Label</code>, <code>Form</code></td>
+<td>(native inputs), error summary</td>
+<td>Forms</td>
+</tr>
+<tr>
+<td>Molecule</td>
+<td><code>FeatureCard</code></td>
+<td>none</td>
+<td>(landmark-free card)</td>
+<td>Product, About, Support</td>
+</tr>
+<tr>
+<td>Molecule</td>
+<td><code>ListingCard</code></td>
+<td>none</td>
+<td>link inside an article</td>
+<td>Listing, Directory</td>
+</tr>
+<tr>
+<td>Molecule</td>
+<td><code>KpiTile</code></td>
+<td>none</td>
+<td>figure + caption</td>
+<td>Portal, Case study</td>
+</tr>
+<tr>
+<td>Molecule</td>
+<td><code>Banner</code></td>
+<td>none (or <code>Toast</code> for toasts)</td>
+<td>status / alert</td>
+<td>Gated features, notices</td>
+</tr>
+<tr>
+<td>Molecule</td>
+<td><code>Testimonial</code></td>
+<td>none</td>
+<td>figure / blockquote</td>
+<td>Home, Case study</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>GlobalNav</code></td>
+<td><code>NavigationMenu</code>, <code>Dialog</code> (mobile)</td>
+<td>disclosure navigation</td>
+<td>Every page</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>LocalNav</code></td>
+<td>none</td>
+<td>navigation landmark</td>
+<td>Product pages</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>HeroTile</code></td>
+<td>none</td>
+<td>none</td>
+<td>Home, Product</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>PromoTile</code></td>
+<td>none</td>
+<td>none</td>
+<td>Home</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>HighlightsCarousel</code></td>
+<td>none (scroll-snap)</td>
+<td>carousel (tabbed or basic)</td>
+<td>Product</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>StatGrid</code></td>
+<td>none</td>
+<td>list</td>
+<td>Product, Case study</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>CompareTable</code></td>
+<td><code>Select</code></td>
+<td>table + listbox</td>
+<td>Compare</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>PricingTable</code></td>
+<td><code>ToggleGroup</code></td>
+<td>radio group (billing)</td>
+<td>Pricing</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>QuoteEstimator</code></td>
+<td><code>Slider</code>, <code>Select</code>, <code>RadioGroup</code></td>
+<td>form + live region</td>
+<td>Pricing, Partner</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>FaqAccordion</code></td>
+<td><code>Tabs</code> + <code>Accordion</code></td>
+<td>tabs + accordion</td>
+<td>FAQ, Product</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>ChatWidget</code></td>
+<td><code>Dialog</code> / <code>Popover</code></td>
+<td>dialog + log + live region</td>
+<td>Every page</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>CtaBand</code></td>
+<td>none</td>
+<td>none</td>
+<td>Every page end</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>Footer</code></td>
+<td><code>Collapsible</code>, <code>Select</code></td>
+<td>disclosure</td>
+<td>Every page</td>
+</tr>
+<tr>
+<td>Organism</td>
+<td><code>CookieConsent</code></td>
+<td><code>Dialog</code> (non-modal)</td>
+<td>dialog (non-modal)</td>
+<td>Every page</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Covered by guidance rather than their own preview:</strong> <code>Modal</code> (Radix <code>Dialog</code>: focus trap, <code>aria-modal</code>, Esc, focus returns to the trigger, <code>shadow-lg</code>, <code>radius-lg</code>, on an <code>overlay</code> scrim); <code>Tabs</code> (Radix <code>Tabs</code>, arrow-key roving focus; see <code>FaqAccordion</code>); <code>Table</code> (native <code>&lt;table&gt;</code> with <code>&lt;caption&gt;</code>, <code>scope</code>, a sticky <code>thead</code>, <code>body-s</code> in dense mode); <code>LogoWall</code> (a grey-scaled logo row, <code>alt</code> = company name, 4/3/2 per row); <code>Toast</code> (Radix <code>Toast</code>, <code>inverse-bg</code>, 5s, pauses on hover and focus, never the only place an error appears); <code>Tooltip</code> (Radix <code>Tooltip</code>, supplementary text only, never required information).</p>
+<h2 id="shared-state-model">Shared state model</h2>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Default</td>
+<td>Tokens as specified</td>
+</tr>
+<tr>
+<td>Hover</td>
+<td><code>dur-fast</code> fill or underline change. Pointer devices only (<code>@media (hover: hover)</code>)</td>
+</tr>
+<tr>
+<td>Focus-visible</td>
+<td>2px <code>focus</code> outline, 2px offset</td>
+</tr>
+<tr>
+<td>Active / pressed</td>
+<td><code>scale(0.98)</code> on buttons and tiles, <code>dur-instant</code></td>
+</tr>
+<tr>
+<td>Disabled</td>
+<td><code>ink-subtle</code> text, <code>border</code> outline, <code>cursor: not-allowed</code>, <code>aria-disabled</code> when it should stay focusable</td>
+</tr>
+<tr>
+<td>Loading</td>
+<td>Label kept, spinner added, <code>aria-busy="true"</code>, width locked to avoid layout shift</td>
+</tr>
+<tr>
+<td>Empty</td>
+<td>Polaris empty state: an illustration-free sentence, why it's empty, one action</td>
+</tr>
+<tr>
+<td>Error</td>
+<td><code>error</code> text and an icon, a message saying what to do, <code>aria-invalid</code>, linked with <code>aria-describedby</code></td>
+</tr>
+</tbody>
+</table></main></div><nav class="sitemap" aria-label="All pages"><div class="sitemap__in"><p class="sitemap__title">Nexora Baseline: all pages</p><div class="sitemap__cols"><div><h2>Preview</h2><ul><li><a href="../index.html">Overview</a></li><li><a href="../example/index.html">Example homepage</a></li><li><a href="../example/product.html">Example product page</a></li><li><a href="../components/index.html">Components</a></li><li><a href="../tokens/index.html">Tokens &amp; styles</a></li><li><a href="../docs/index.html">Guidelines</a></li><li><a href="https://github.com/joshstevensonx/joshstevensonx.github.io">Source on GitHub</a></li></ul></div><div><h2>Guidelines</h2><ul><li><a href="../docs/index.html">Overview (README)</a></li><li><a href="../docs/01-executive-summary.html">01 · Executive summary</a></li><li><a href="../docs/02-apple-patterns.html">02 · Apple pattern breakdown</a></li><li><a href="../docs/03-best-of-matrix.html">03 · Best-of matrix</a></li><li><a href="../docs/04-tokens.html">04 · Design tokens</a></li><li><a href="../docs/05-site-archetypes.html">05 · Site archetypes and IA</a></li><li><a href="../docs/06-page-templates.html">06 · Page templates</a></li><li><a href="../docs/07-component-library.html" aria-current="page">07 · Component library</a></li><li><a href="../docs/08-motion.html">08 · Motion and scroll storytelling</a></li><li><a href="../docs/09-content-design.html">09 · Content design</a></li><li><a href="../docs/10-forms-conversion.html">10 · Forms and conversion</a></li><li><a href="../docs/11-support-chat.html">11 · Support and chat</a></li><li><a href="../docs/12-imagery-media.html">12 · Imagery and media</a></li><li><a href="../docs/13-tech-stack.html">13 · Reference tech stack</a></li><li><a href="../docs/14-quality-gates.html">14 · Quality gates</a></li><li><a href="../docs/15-governance.html">15 · Design-system governance</a></li><li><a href="../docs/16-adoption-playbook.html">16 · Adoption playbook</a></li><li><a href="../docs/17-open-questions.html">17 · Open questions</a></li><li><a href="../docs/contrast-report.html">Contrast report</a></li></ul></div><div><h2>Component guides</h2><ul><li><a href="../docs/components/Button.html">Button</a></li><li><a href="../docs/components/TextLink.html">TextLink</a></li><li><a href="../docs/components/FormField.html">FormField</a></li><li><a href="../docs/components/GlobalNav.html">GlobalNav</a></li><li><a href="../docs/components/LocalNav.html">LocalNav</a></li><li><a href="../docs/components/Footer.html">Footer</a></li><li><a href="../docs/components/HeroTile.html">HeroTile</a></li><li><a href="../docs/components/PromoTile.html">PromoTile</a></li><li><a href="../docs/components/HighlightsCarousel.html">HighlightsCarousel</a></li><li><a href="../docs/components/CtaBand.html">CtaBand</a></li><li><a href="../docs/components/FeatureCard.html">FeatureCard</a></li><li><a href="../docs/components/ListingCard.html">ListingCard</a></li><li><a href="../docs/components/StatGrid.html">StatGrid</a></li><li><a href="../docs/components/KpiTile.html">KpiTile</a></li><li><a href="../docs/components/CompareTable.html">CompareTable</a></li><li><a href="../docs/components/PricingTable.html">PricingTable</a></li><li><a href="../docs/components/QuoteEstimator.html">QuoteEstimator</a></li><li><a href="../docs/components/FaqAccordion.html">FaqAccordion</a></li><li><a href="../docs/components/Testimonial.html">Testimonial</a></li><li><a href="../docs/components/ChatWidget.html">ChatWidget</a></li><li><a href="../docs/components/Banner.html">Banner</a></li><li><a href="../docs/components/CookieConsent.html">CookieConsent</a></li></ul></div></div></div></nav>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
