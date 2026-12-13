@@ -15,6 +15,10 @@ A brand-neutral website design system that every Nexora site starts from. Its lo
 
 The example content uses **Ndlela**, a fictional brand made up for the demo.
 
+## Start a new client site
+
+Use [`prompts/adapt-baseline.md`](prompts/adapt-baseline.md): fill in the company details and paste it into a new chat. It walks through the adoption playbook, from audit through tokens, page plan, copy, build and quality gates.
+
 ## Use it
 
 ```html
@@ -41,6 +45,7 @@ tokens/tokens.json           source of truth
 exports/tokens.dtcg.json     W3C DTCG format, three tiers (primitive → semantic → component)
 exports/tailwind.preset.js   Tailwind preset; every utility maps to a CSS variable
 exports/contrast-report.md   200 colour pairs checked against WCAG 2.2 AA, all pass
+prompts/adapt-baseline.md    prompt for adapting the baseline to a given company
 guidelines/                  the guidelines and each component's README, as Markdown
 docs/, components/, tokens/, example/   the preview site (static HTML, no build step)
 ```
